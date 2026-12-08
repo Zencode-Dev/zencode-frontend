@@ -13,7 +13,7 @@ import { PROJECTS } from '../../data/projects.data';
   templateUrl: './desarrollo-web.component.html',
 })
 export class DesarrolloWebComponent implements OnInit {
-  relatedProjects = PROJECTS.filter((p) => ['Rufina Web', 'Zshop'].includes(p.title));
+  relatedProjects = PROJECTS.filter((p) => ['Rufina Web', 'ZShop'].includes(p.title));
 
   features = [
     {
